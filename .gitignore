@@ -1,0 +1,6 @@
+venv/
+chrome_profile/
+debug_screenshots/
+__pycache__/
+*.pyc
+.env

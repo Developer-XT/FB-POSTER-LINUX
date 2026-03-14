@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Name=Launch Auto-Poster
+Comment=Run the Facebook Auto-Poster Script
+Exec=xfce4-terminal -e "/home/o_o/Downloads/POST/Launch_AutoPoster.sh"
+Icon=utilities-terminal
+Terminal=false
+Type=Application
